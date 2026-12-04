@@ -4,9 +4,11 @@ Autorennspiel auf der echten Landkarte im Massstab 1:1. Karte von OpenStreetMap,
 Gratis und ohne Werbung. Das Spiel braucht Internet. Schon besuchte Gegenden liegen auf der Platte und laden danach schneller.
 
 STARTEN
-  Projekt World Drive.exe doppelklicken. F11 ist Vollbild.
-  Windows meldet beim ersten Start eventuell "Der Computer wurde durch Windows geschützt", weil das Programm nicht signiert ist.
+  Projekt-World-Drive-Setup.exe ausführen (keine Adminrechte nötig). Danach liegt das Spiel als Symbol auf dem Desktop und im Startmenü.
+  Windows meldet beim ersten Start eventuell "Der Computer wurde durch Windows geschützt", weil das Programm nicht signiert ist (beim Installer und beim Spiel).
   Dann "Weitere Informationen" und "Trotzdem ausführen" wählen.
+  An die Taskleiste anheften: Spiel starten, Rechtsklick auf sein Symbol in der Taskleiste, "An Taskleiste anheften".
+  Ohne Installation: die ZIP-Version entpacken und Projekt World Drive.exe doppelklicken. F11 ist Vollbild.
 
 ANMELDEN
   Vor dem ersten Spiel legst du im Startmenü ein Konto an (Name und Passwort, mindestens 8 Zeichen). Danach meldet sich das Spiel von selbst an.
