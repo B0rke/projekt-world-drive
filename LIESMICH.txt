@@ -1,0 +1,151 @@
+PROJEKT WORLD DRIVE
+
+Autorennspiel auf der echten Landkarte im Massstab 1:1. Karte von OpenStreetMap, echte Höhen, echte Physik.
+Gratis und ohne Werbung. Das Spiel braucht Internet. Schon besuchte Gegenden liegen auf der Platte und laden danach schneller.
+
+STARTEN
+  Projekt World Drive.exe doppelklicken. F11 ist Vollbild.
+  Windows meldet beim ersten Start eventuell "Der Computer wurde durch Windows geschützt", weil das Programm nicht signiert ist.
+  Dann "Weitere Informationen" und "Trotzdem ausführen" wählen.
+
+ANMELDEN
+  Vor dem ersten Spiel legst du im Startmenü ein Konto an (Name und Passwort, mindestens 8 Zeichen). Danach meldet sich das Spiel von selbst an.
+  Ohne Anmeldung lässt sich nichts spielen, auch nicht allein.
+
+STEUERUNG
+  W A S D oder Pfeile   Fahren
+  Leertaste             Handbremse
+  Shift                 Nitro
+  E / Q                 Hoch- und herunterschalten (bei manueller Schaltung)
+  C / B                 Kamera wechseln / zurückschauen
+  M                     Karte. Ort antippen, dann "Route berechnen" oder "Hierhin reisen"
+  R                     Zurück auf die Strasse
+  Enter                 Rennen oder Garage öffnen
+  Esc                   Pause, Einstellungen
+  Ein Gamepad geht auch.
+
+GARAGEN UND WERKSTATT
+  W auf der Karte (M). Einfach in die Halle fahren und anhalten. Dort gibt es Autos, Teile, Tuning, Farben und die Reparatur.
+  Unfälle beschädigen das Auto. Ab der Hälfte verliert es Kraft, bei Totalschaden fährt es nur noch im Notlauf und darf keine Rennen fahren.
+  Repariert wird nur in der Werkstatt und kostet Geld. Geht nichts mehr, hilft der Abschleppdienst oder die Pannenhilfe im Pausenmenü.
+  Fahrgeld: Solange du mindestens 30 km/h fährst, verdienst du nebenbei Geld, je schneller, desto mehr. Der Kontostand oben rechts zählt dabei laufend hoch und wird grün.
+  Es zählt nur, wie schnell das Auto wirklich fährt. Burnouts und durchdrehende Räder bringen nichts.
+  Drift: Querfahren gibt Rauch und ausserhalb von Rennen Driftpunkte und Geld. Wer länger als 4 Sekunden am Stück driftet,
+  bringt die Hinterreifen zum Brennen. Das ist nur ein Effekt und macht keinen Schaden.
+  Bezahlt wird in der Währung des Landes, in dem du gerade fährst: Franken in der Schweiz, Euro in Deutschland, Dollar in den USA und so weiter.
+  Die Kurse sind feste, gerundete Werte. Werkstatt und Abschleppen kosten je nach Land verschieden viel, zum Beispiel in Deutschland etwa ein Fünftel weniger als in der Schweiz.
+
+AUTOMODELLE
+  Echte 3D-Modelle kommen als GLB-Dateien in einen dieser Ordner:
+    %APPDATA%\Projekt World Drive\autos
+    oder in den Ordner "autos" neben Projekt World Drive.exe
+  Dateinamen: kaefer, mini, golf, wrx, mustang, supra, m3, rs6, gtr, amg, gt3, huracan, f488, chiron
+  Beispiel: golf.glb. Danach das Spiel neu starten. Fehlt ein Modell, erscheint ein einfaches, selbst gezeichnetes Auto.
+  Mitgeliefert sind Modelle für Rundling, Minimo, Kompakt, Muscle GT, Kombi und Stern GT. Die übrigen Autos fahren mit dem einfachen Modell,
+  bis du selbst eines mit passender Lizenz hineinlegst.
+  Optional meta.json im selben Ordner, zum Beispiel:
+    { "golf": { "title": "Mein Auto", "by": "Name", "url": "https://sketchfab.com/...", "lic": "CC BY 4.0", "flip": true } }
+  "flip" dreht ein Auto um, das rückwärts steht. Bei CC BY muss der Urheber genannt sein, das Spiel zeigt ihn im Pausenmenü.
+
+DIE GANZE WELT
+  Im Startmenü wählst du zuerst das Land und dann die Stadt. Fehlt deine Stadt, nimm "Andere Stadt …" und schreib den Namen.
+  Während der Fahrt bringt dich die Pause mit "Zum Startmenü" zurück zur Auswahl.
+  Auf der Karte (M) kannst du überall hintippen oder oben einen Ort suchen. Danach "Route berechnen" oder "Hierhin reisen".
+  Nach "Route berechnen" macht "Als Rennen fahren" aus der Route ein Rennen gegen fünf Fahrer, überall auf der Welt.
+  Ein Pfeil oben zeigt die Richtung zum Ziel und im Rennen. Orange heisst wenden.
+  Im Rennen sind die Abzweigungen mit rot-weissen Barrikaden gesperrt.
+  Im Wasser schwimmt das Auto zwei Sekunden, dann geht es auf der Strasse weiter.
+
+ALLEIN, ÖFFENTLICH ODER PRIVAT
+  Im Startmenü wählst du: Allein, Öffentlicher Server oder Privat mit Freunden.
+  Für die beiden Online-Arten brauchst du ein Konto (Name und Passwort, mindestens 8 Zeichen). Geld, Autos und Tuning werden im Konto gespeichert.
+  Privat: "Neuen Raum öffnen" gibt dir einen sechsstelligen Code. Nur wer ihn kennt, fährt mit.
+  Konten gelten je Server. Ohne Serveradresse liegt das Konto nur auf diesem Computer.
+
+  Freunde im selben WLAN:
+    1. Einer geht in Einstellungen, "Im WLAN freigeben". Windows fragt eventuell nach der Firewall, private Netzwerke genügen.
+    2. Es erscheint eine Adresse, zum Beispiel 192.168.1.20:8421. Alle (auch der Gastgeber) tragen sie bei "Online-Server" ein.
+    3. Die Freigabe ist nach jedem Start wieder aus.
+  Spieler auf der ganzen Welt:
+    Dafür muss server.cjs dauernd auf einem Computer im Internet laufen (zum Beispiel ein gemieteter Server).
+    Dort Node.js installieren, diesen Quellordner kopieren und starten:  HOST=0.0.0.0 node server.cjs
+    Besser mit Verschlüsselung davor (zum Beispiel Caddy), dann lautet die Adresse wss://dein-name.ch
+  Sicherheit: Das Passwort selbst wird nie gesendet, nur ein daraus abgeleiteter Wert, und der Server speichert davon nur einen scrypt-Wert.
+  Ohne wss ist die Verbindung aber nicht verschlüsselt. Nimm ein Passwort, das du sonst nirgends brauchst.
+  Passwort vergessen: Es gibt keine Wiederherstellung, weil das Spiel keine E-Mail-Adressen kennt.
+  Der Server prüft Rekorde und Spielstände nur grob. Wer schummeln will, kann es.
+
+GRAFIK
+  Echte Gebäude (Form, Höhe und Dach aus amtlichen 3D-Daten, gratis und ohne Konto) gibt es in drei Ländern:
+    Schweiz: swissBUILDINGS3D von swisstopo, Dachfarben aus dem Luftbild SWISSIMAGE.
+    Deutschland: basemap.de 3D-Gebäude (LoD2) der Vermessungsämter. Dachfarben nach Gegend, weil es kein einheitliches freies Luftbild gibt.
+    Niederlande: 3D Basisvoorziening von Kadaster/PDOK (LoD2.2), Dachfarben aus dem freien PDOK-Luftbild.
+  Sie erscheinen im Umkreis von gut 300 Metern, weiter weg und in allen anderen Ländern stehen nachgebaute Häuser aus OpenStreetMap.
+  Unten in der Mitte steht, von wem die Gebäude sind, die du gerade siehst.
+  Die Fassaden (Fenster, Putzfarbe) sind auch dort erfunden, denn dafür gibt es keine freien Daten.
+  Häuser, Dächer, Strassen und Wiesen tragen Fotomaterialien von Poly Haven und ambientCG (beide CC0, frei nutzbar).
+  Baustil, Farben und Dächer richten sich nach der Gegend. Die Fassaden sind passend erfunden, keine Fotos des einzelnen Hauses.
+  Strassen sind eigene, ebene Fahrbahnen mit Markierungen. In Ortschaften haben grössere Strassen Trottoirs mit Randstein,
+  ausserorts ein Bankett. An Kreuzungen fehlen Trottoir und Linien, damit nichts quer über die Fahrbahn läuft.
+  Gleise: Tramgleise und Gleise in der Strasse liegen bündig in der Fahrbahn, Eisenbahngleise auf Schotter mit Schwellen und Schienen.
+  Einstellungen, Grafik: Mittel ist für eingebaute Grafikchips gedacht. Hoch und Ultra bringen Leuchten, weiche Schatten in Ecken
+  und unter dem Auto, mehr Gras und mehr Schärfe, brauchen aber eine starke Grafikkarte.
+  Wird es langsam, senkt das Spiel von selbst zuerst die Auflösung und dann die Grasmenge.
+
+GOOGLE-FOTOWELT (freiwillig, mit eigenem Google-Schlüssel)
+  Damit stehen überall auf der Welt echte Häuser, Bäume und Boden aus Google-Luftbildern (Photorealistic 3D Tiles).
+  Einrichten, einmalig:
+    1. https://console.cloud.google.com öffnen, ein Projekt anlegen und ein Abrechnungskonto hinterlegen (Google verlangt das, auch für das Gratiskontingent).
+    2. Unter "APIs und Dienste" die "Map Tiles API" aktivieren.
+    3. Unter "Anmeldedaten" einen API-Schlüssel erstellen. Ihn einschränken: nur "Map Tiles API" erlauben.
+       Setz bei Google ein Budget mit Warnung, damit keine Überraschung kommt. Kosten und Gratismenge stehen auf der Preisseite von Google.
+    4. Im Spiel: Einstellungen, Google-Schlüssel eintragen, Google-Fotowelt auf "An", Fertig.
+  Der Schlüssel bleibt nur auf diesem Computer (in den Spieleinstellungen) und geht nur an Google, nie an den Spielserver.
+  Die Fotokacheln kommen direkt von Google und werden nicht gespeichert. Unten im Bild steht, von wem die Fotos sind.
+  Gefahren wird weiter auf dem Spielgelände: Die Fotos liegen darüber, das Auto kann darum etwas einsinken oder schweben,
+  und Hindernisse sind die Häuser aus der Karte, nicht die auf den Fotos. Die Fotos haben ihr Tageslicht eingebrannt, nachts werden sie nur dunkler.
+  Ohne Schlüssel oder ohne Fotos an einem Ort zeigt das Spiel wie bisher die eigene Welt.
+
+GRENZEN
+  Tunnel verlaufen auf der Oberfläche, weil das Höhenmodell keine Hohlräume kennt.
+  Wo eine Strasse unter einem Haus durchführt, hat das Haus ein Tor. Zu tief liegende Brücken werden angehoben oder zur Kreuzung.
+  Ausserhalb von Schweiz, Deutschland und Niederlanden haben Häuser echte Grundrisse und Höhen, aber Dachform und Fassade sind nach Grundriss und Gegend erfunden.
+  Die deutschen Gebäude kommen aus einem Beta-Dienst (basemap.de 3D). Seine Lizenz gilt für die Testphase und erlaubt kein Speichern auf der Platte:
+  Das Spiel hält sie darum nur im Arbeitsspeicher und lädt sie bei jedem Start neu. Fällt der Dienst aus oder endet die Testphase, stehen dort wieder die nachgebauten Häuser.
+  In engen Altstadtgassen stehen die echten Mauern manchmal näher, als die Strasse auf der Karte breit ist.
+  Wo OpenStreetMap wenig weiss, ist auch im Spiel wenig: in manchen Gegenden fehlen Häuser oder kleine Strassen.
+  Linksverkehr und Wüsten sind nach groben Gebieten eingetragen, an Grenzen kann es einmal falsch sein.
+
+WAS INS INTERNET GEHT
+  Kartenkacheln und Höhen: die Nummern der Kacheln, also ungefähr, wo du im Spiel bist.
+  Routen und nächste Strasse (OSRM): Start und Ziel im Spiel. Ortssuche (Nominatim, OpenStreetMap): der eingegebene Suchtext.
+  Land für die Währung (ebenfalls Nominatim): dein Standort, auf etwa 1 km gerundet, höchstens alle paar Sekunden und nur nach etwa 1 km Fahrt.
+  In der Schweiz zusätzlich swisstopo (Gebäude und Luftbilder), in Deutschland das Bundesamt für Kartographie und Geodäsie (basemap.de),
+  in den Niederlanden PDOK (Gebäude und Luftbilder): jeweils nur Kachelnummern, also ungefähr, wo du bist.
+  Mit Google-Fotowelt: an Google gehen dein Schlüssel und die Kachelnummern rund um dein Auto.
+  Sonst nichts, ausser du trägst selbst einen Online-Server ein.
+
+RECHTE
+  Karte: OpenFreeMap, OpenMapTiles, Daten von OpenStreetMap-Mitwirkenden (ODbL). Höhen: Mapzen/Tilezen auf AWS (SRTM, EU-DEM und weitere).
+  Gebäude und Luftbilder der Schweiz: © swisstopo, freie Geodaten (swissBUILDINGS3D, SWISSIMAGE). Draco-Decoder: Google (Apache 2.0).
+  Gebäude Deutschland: © GeoBasis-DE/BKG 2026, basemap.de 3D-Beta, im Spiel verändert (Fenster, Farben, auf das Spielgelände gesetzt).
+  Gebäude und Luftbild Niederlande: © Kadaster/PDOK (3D Basisvoorziening) und Beeldmateriaal Nederland, CC BY 4.0, im Spiel verändert.
+  meshoptimizer-Decoder: Arseny Kapoulkine (MIT).
+  Technik: three.js (MIT), Rapier (Apache 2.0), Electron (MIT). Lizenzen unter web/vendor.
+  Die Autos im Spiel tragen Fantasienamen. Fahrzeugformen und Markennamen in den Modelltiteln unten gehören ihren Inhabern.
+  Das Spiel steht in keiner Verbindung zu Autoherstellern.
+
+URHEBER DER AUTOMODELLE (Sketchfab, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+  "VW Beetle" von AlessioPassera
+    https://sketchfab.com/3d-models/vw-beetle-b8d6c9706f0746628cdf184d268c0e56
+  "Mini Cooper S Facelift" von Mona x Supercars
+    https://sketchfab.com/3d-models/mini-cooper-s-facelift-2baca439d2494e02b99596014b49ebd3
+  "vw golf 5 gti" von Preview2SEbIT69
+    https://sketchfab.com/3d-models/vw-golf-5-gti-4389c32f54964b5ab01aa8462419b6c1
+  "My Unmarked 2015 Ford Mustang GT" von Emmanual Robinson, Jr.
+    https://sketchfab.com/3d-models/my-unmarked-2015-ford-mustang-gt-7999c3aec2fc4973a5668603e1d288ae
+  "Audi RS6 Avant" von mexiflush
+    https://sketchfab.com/3d-models/audi-rs6-avant-5cd2957f114742729290f1f499d2f60d
+  "Mercedes Benz AMG GT" von Yan Carvalho
+    https://sketchfab.com/3d-models/mercedes-benz-amg-gt-661dcab94455463784651a3ebc63cfb9
+  Geändert: Ausrichtung, Lack, Räder, Namen. Beim Kombi und beim Rundling auch die Materialien.

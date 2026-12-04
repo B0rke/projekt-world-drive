@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projekt World Drive – Autospiel auf der echten Weltkarte</title>
+<meta name="description" content="Gratis Autorennspiel für Windows auf der echten Landkarte im Massstab 1:1. Jede Strasse, jede Stadt, jeder Pass.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0b1b27;--card:#12283a;--txt:#e8eef3;--mut:#9fb3c2;--gelb:#ffd21f;--gruen:#7fe08a}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--txt)}
+a{color:var(--gelb)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(11,27,39,.1),rgba(11,27,39,.55) 55%,var(--bg)),url(bilder/dorf.jpg) center/cover}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px;width:100%}
+h1{font:italic 900 clamp(44px,8vw,96px)/.95 "Segoe UI",sans-serif;margin:0 0 14px;letter-spacing:-1px;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+h1 span{color:var(--gelb);display:block}
+.lead{font-size:clamp(18px,2.2vw,22px);max-width:640px;margin:0 0 28px;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--gelb);color:#111;font-weight:800;font-size:20px;padding:16px 30px;border-radius:10px;text-decoration:none;box-shadow:0 8px 30px rgba(255,210,31,.25);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:24px;height:24px}
+.klein{color:var(--mut);font-size:14px;margin:12px 0 60px}
+section{padding:56px 0}
+h2{font:italic 800 32px/1.2 "Segoe UI",sans-serif;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.k{background:var(--card);border-radius:12px;padding:20px 22px}
+.k b{display:block;font-size:19px;margin-bottom:6px}
+.k p{margin:0;color:var(--mut);font-size:15px}
+.bilder{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bilder img{width:100%;border-radius:10px;display:block}
+ol li{margin-bottom:8px}
+.hinweis{background:#1b2f20;border-left:4px solid var(--gruen);padding:14px 18px;border-radius:6px;color:#d6efd9;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td{padding:7px 10px;border-bottom:1px solid #22394c;vertical-align:top}
+td:first-child{color:var(--mut);white-space:nowrap}
+footer{color:var(--mut);font-size:13px;padding:40px 0 60px;border-top:1px solid #1d3446}
+@media(max-width:640px){.bilder{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>Projekt<span>World Drive</span></h1>
+  <p class="lead">Fahr auf der ganzen echten Welt im Massstab 1:1. Jede Strasse, jeder Pass, jede Stadt, mit echten Höhen und echter Fahrphysik. Gratis.</p>
+  <a class="btn" id="dl" href="https://github.com/B0rke/projekt-world-drive/releases/latest/download/Projekt-World-Drive-Windows.zip">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>
+    Gratis herunterladen
+  </a>
+  <p class="klein">Für Windows 10 und 11 (64 Bit) · etwa 200 MB · braucht Internet · <a href="https://github.com/B0rke/projekt-world-drive/releases">alle Versionen</a></p>
+</div></header>
+
+<section><div class="wrap">
+  <h2>Was dich erwartet</h2>
+  <div class="grid">
+    <div class="k"><b>Die echte Welt</b><p>Karte aus OpenStreetMap mit echten Höhen. Wähl Land und Stadt oder tipp auf der Karte irgendwohin.</p></div>
+    <div class="k"><b>Echte Gebäude</b><p>In der Schweiz, in Deutschland und in den Niederlanden stehen die Häuser aus amtlichen 3D-Daten.</p></div>
+    <div class="k"><b>Rennen überall</b><p>Route auf der Karte wählen und als Rennen gegen fünf Gegner fahren, egal wo auf der Welt.</p></div>
+    <div class="k"><b>14 Autos</b><p>Vom Rundling bis zum Hyper W16. Mit Tuning, Lack, Schaden und Werkstatt.</p></div>
+    <div class="k"><b>Geld beim Fahren</b><p>Ab 30 km/h verdienst du laufend Geld, je schneller, desto mehr. Bezahlt wird in der Währung des Landes.</p></div>
+    <div class="k"><b>Drift und Feuer</b><p>Driften gibt Punkte und Rauch. Wer lange genug quer fährt, bringt die Reifen zum Brennen.</p></div>
+    <div class="k"><b>Mit Freunden</b><p>Allein, auf einem Server oder privat mit Code, auch im selben WLAN.</p></div>
+    <div class="k"><b>Tag, Nacht und Wetter</b><p>Dazu Bäume, Gras, Gleise und Trottoirs, je nach Gegend passend.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="bilder">
+    <img src="bilder/newyork.jpg" alt="Fahrt durch Manhattan" loading="lazy">
+    <img src="bilder/tokio.jpg" alt="Fahrt durch Tokio, Shibuya" loading="lazy">
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>So startest du</h2>
+  <ol>
+    <li>Oben auf <b>Gratis herunterladen</b> klicken.</li>
+    <li>Die ZIP-Datei mit Rechtsklick und <b>Alle extrahieren</b> entpacken.</li>
+    <li>Im entpackten Ordner <b>Projekt World Drive.exe</b> doppelklicken.</li>
+    <li>Im Startmenü ein Konto anlegen (Name und Passwort, bleibt auf deinem Computer) und losfahren.</li>
+  </ol>
+  <p class="hinweis">Windows zeigt beim ersten Start vielleicht <i>"Der Computer wurde durch Windows geschützt"</i>. Das kommt, weil das Spiel nicht kostenpflichtig signiert ist. Klick auf <b>Weitere Informationen</b> und dann <b>Trotzdem ausführen</b>.</p>
+  <p><b>Steuerung:</b> W A S D oder Pfeile fahren, Leertaste Handbremse, Shift Nitro, M Karte, R zurück auf die Strasse, Esc Pause. Ein Gamepad geht auch. Mehr steht im <a href="LIESMICH.txt">LIESMICH</a>.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Rechte und Quellen</h2>
+  <table>
+    <tr><td>Karte</td><td>© OpenStreetMap-Mitwirkende (ODbL), OpenFreeMap, OpenMapTiles</td></tr>
+    <tr><td>Höhen</td><td>Mapzen/Tilezen Terrain Tiles auf AWS (SRTM, EU-DEM und weitere)</td></tr>
+    <tr><td>Routen und Suche</td><td>OSRM, Nominatim (OpenStreetMap)</td></tr>
+    <tr><td>Schweiz</td><td>© swisstopo (swissBUILDINGS3D, SWISSIMAGE)</td></tr>
+    <tr><td>Deutschland</td><td>© GeoBasis-DE/BKG, basemap.de 3D (Beta), im Spiel verändert</td></tr>
+    <tr><td>Niederlande</td><td>© Kadaster/PDOK, Beeldmateriaal Nederland, CC BY 4.0, im Spiel verändert</td></tr>
+    <tr><td>Materialien</td><td>Poly Haven und ambientCG (CC0)</td></tr>
+    <tr><td>Technik</td><td>three.js (MIT), Rapier (Apache 2.0), Electron (MIT), meshoptimizer (MIT), Draco (Apache 2.0)</td></tr>
+  </table>
+  <h2 style="margin-top:36px;font-size:24px">Automodelle (CC BY 4.0, von Sketchfab, im Spiel verändert)</h2>
+  <table>
+    <tr><td>Rundling 1300</td><td><a href="https://sketchfab.com/3d-models/vw-beetle-b8d6c9706f0746628cdf184d268c0e56">"VW Beetle"</a> von AlessioPassera</td></tr>
+    <tr><td>Minimo S</td><td><a href="https://sketchfab.com/3d-models/mini-cooper-s-facelift-2baca439d2494e02b99596014b49ebd3">"Mini Cooper S Facelift"</a> von Mona x Supercars</td></tr>
+    <tr><td>Kompakt R5</td><td><a href="https://sketchfab.com/3d-models/vw-golf-5-gti-4389c32f54964b5ab01aa8462419b6c1">"vw golf 5 gti"</a> von Preview2SEbIT69</td></tr>
+    <tr><td>Muscle GT</td><td><a href="https://sketchfab.com/3d-models/my-unmarked-2015-ford-mustang-gt-7999c3aec2fc4973a5668603e1d288ae">"My Unmarked 2015 Ford Mustang GT"</a> von Emmanual Robinson, Jr.</td></tr>
+    <tr><td>Kombi R600</td><td><a href="https://sketchfab.com/3d-models/audi-rs6-avant-5cd2957f114742729290f1f499d2f60d">"Audi RS6 Avant"</a> von mexiflush</td></tr>
+    <tr><td>Stern GT</td><td><a href="https://sketchfab.com/3d-models/mercedes-benz-amg-gt-661dcab94455463784651a3ebc63cfb9">"Mercedes Benz AMG GT"</a> von Yan Carvalho</td></tr>
+  </table>
+  <p style="color:var(--mut);font-size:14px">Lizenz der Modelle: <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>. Die übrigen Autos fahren mit einem einfachen, selbst gezeichneten Modell. Die Autos im Spiel tragen Fantasienamen. Markennamen in den Modelltiteln gehören ihren Inhabern, das Spiel steht in keiner Verbindung zu Autoherstellern.</p>
+</div></section>
+
+<footer><div class="wrap">Projekt World Drive · gratis und ohne Werbung · <a href="https://github.com/B0rke/projekt-world-drive">GitHub</a></div></footer>
+</body>
+</html>
