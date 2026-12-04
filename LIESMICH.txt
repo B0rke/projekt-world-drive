@@ -123,6 +123,7 @@ WAS INS INTERNET GEHT
   In der Schweiz zusätzlich swisstopo (Gebäude und Luftbilder), in Deutschland das Bundesamt für Kartographie und Geodäsie (basemap.de),
   in den Niederlanden PDOK (Gebäude und Luftbilder): jeweils nur Kachelnummern, also ungefähr, wo du bist.
   Mit Google-Fotowelt: an Google gehen dein Schlüssel und die Kachelnummern rund um dein Auto.
+  Beim Start fragt das Spiel GitHub nach der neuesten Version (nur die Anfrage, keine Daten von dir) und meldet, wenn es ein Update gibt.
   Sonst nichts, ausser du trägst selbst einen Online-Server ein.
 
 RECHTE
