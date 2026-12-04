@@ -58,6 +58,13 @@ DIE GANZE WELT
   Im Rennen sind die Abzweigungen mit rot-weissen Barrikaden gesperrt.
   Im Wasser schwimmt das Auto zwei Sekunden, dann geht es auf der Strasse weiter.
 
+VERKEHR
+  Einstellungen, Verkehr: Kein, Wenig, Normal oder Viel (bis 36 Autos rund um dich).
+  Die anderen Fahrer halten Abstand, bremsen vorausschauend und haben verschiedene Charaktere, von ruhig bis zügig.
+  An grossen Kreuzungen in Ortschaften stehen Ampeln, an die sich die anderen Fahrer halten. Sonst hat die grössere Strasse Vortritt,
+  bei gleich grossen Strassen gilt Rechtsvortritt (bei Linksverkehr Linksvortritt). Auch du bekommst so deinen Vortritt.
+  Die Ampeln sind nicht die echten: Wo sie stehen, ergibt sich aus der Grösse der Strassen.
+
 ALLEIN, ÖFFENTLICH ODER PRIVAT
   Im Startmenü wählst du: Allein, Öffentlicher Server oder Privat mit Freunden.
   Für die beiden Online-Arten brauchst du ein Konto (Name und Passwort, mindestens 8 Zeichen). Geld, Autos und Tuning werden im Konto gespeichert.
